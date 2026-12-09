@@ -1,5 +1,5 @@
 /* Estoque Mercado Líder — service worker (funciona sem internet) */
-const V='eml-v2.0';
+const V='eml-v2.1';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 const ZX='https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
 self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(V);
